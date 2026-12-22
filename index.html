@@ -4,10 +4,10 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Sreehari S - M.Tech Computer Science student, Python Developer and Machine Learning enthusiast.">
+<meta name="theme-color" content="#080d1b">
 
-<meta name="description" content="Sreehari S - Python Developer, Machine Learning and Computer Vision enthusiast.">
-
-<title>Sreehari S | Personal Portfolio</title>
+<title>Sreehari S | Developer Portfolio</title>
 
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -22,6 +22,7 @@
     --purple: #a78bfa;
     --white: #f1f5f9;
     --muted: #a3b2c8;
+    --border: #ffffff16;
 }
 
 * {
@@ -57,14 +58,14 @@ header {
     z-index: 100;
     background: rgba(8,13,27,.95);
     backdrop-filter: blur(14px);
-    border-bottom: 1px solid #ffffff12;
+    border-bottom: 1px solid var(--border);
 }
 
 nav {
     min-height: 75px;
     display: flex;
-    justify-content: space-between;
     align-items: center;
+    justify-content: space-between;
 }
 
 .logo {
@@ -75,13 +76,13 @@ nav {
 
 .nav-links {
     display: flex;
-    gap: 25px;
+    gap: 22px;
     list-style: none;
 }
 
 .nav-links a {
     color: var(--muted);
-    font-size: 14px;
+    font-size: 13px;
     transition: .3s;
 }
 
@@ -91,14 +92,14 @@ nav {
 
 .menu-btn {
     display: none;
+    border: none;
     background: none;
     color: white;
-    border: none;
-    font-size: 25px;
+    font-size: 26px;
     cursor: pointer;
 }
 
-/* HERO */
+/* HERO SECTION */
 
 .hero {
     min-height: 88vh;
@@ -203,11 +204,15 @@ nav {
 }
 
 @keyframes float {
-    0%, 100% { transform: translateY(0); }
-    50% { transform: translateY(-13px); }
+    0%, 100% {
+        transform: translateY(0);
+    }
+    50% {
+        transform: translateY(-13px);
+    }
 }
 
-/* GENERAL SECTIONS */
+/* COMMON SECTION */
 
 section:not(.hero) {
     padding: 85px 0;
@@ -234,7 +239,7 @@ section:not(.hero) {
 
 .skill-card {
     background: var(--surface);
-    border: 1px solid #ffffff12;
+    border: 1px solid var(--border);
     padding: 22px 15px;
     border-radius: 12px;
     text-align: center;
@@ -259,7 +264,7 @@ section:not(.hero) {
     grid-template-columns: .9fr 1.1fr;
     overflow: hidden;
     background: var(--surface);
-    border: 1px solid #ffffff15;
+    border: 1px solid var(--border);
     border-radius: 18px;
     transition: .3s;
 }
@@ -276,11 +281,11 @@ section:not(.hero) {
 }
 
 .project-art img {
-    display: block;
     width: 100%;
     height: 100%;
     min-height: 320px;
     object-fit: cover;
+    display: block;
     transition: transform .5s;
 }
 
@@ -326,6 +331,58 @@ section:not(.hero) {
     font-size: 14px;
 }
 
+/* CERTIFICATIONS */
+
+.certification-card {
+    max-width: 850px;
+    padding: 30px;
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 16px;
+    transition: .3s;
+}
+
+.certification-card:hover {
+    transform: translateY(-5px);
+    border-color: var(--blue);
+}
+
+.certificate-badge {
+    display: inline-block;
+    background: #163b36;
+    color: #6ee7b7;
+    padding: 6px 13px;
+    border-radius: 20px;
+    font-size: 12px;
+    font-weight: 700;
+}
+
+.certification-card h3 {
+    font-size: 21px;
+    line-height: 1.5;
+    margin: 15px 0;
+}
+
+.certification-card p {
+    color: var(--muted);
+    font-size: 14px;
+    margin: 5px 0;
+}
+
+.certificate-score {
+    font-size: 35px;
+    font-weight: 800;
+    color: var(--blue);
+    margin: 15px 0;
+}
+
+.certificate-details {
+    margin: 18px 0;
+    padding: 15px;
+    background: #1a2942;
+    border-radius: 9px;
+}
+
 /* EDUCATION */
 
 .timeline {
@@ -369,7 +426,7 @@ section:not(.hero) {
     padding: 45px 25px;
     border-radius: 18px;
     background: linear-gradient(135deg, #142443, #28204b);
-    border: 1px solid #ffffff12;
+    border: 1px solid var(--border);
 }
 
 .contact-box p {
@@ -384,7 +441,7 @@ section:not(.hero) {
     flex-wrap: wrap;
 }
 
-/* ANIMATIONS */
+/* REVEAL ANIMATION */
 
 .reveal {
     opacity: 0;
@@ -403,7 +460,7 @@ footer {
     padding: 25px;
     text-align: center;
     color: var(--muted);
-    border-top: 1px solid #ffffff12;
+    border-top: 1px solid var(--border);
     font-size: 13px;
 }
 
@@ -472,6 +529,10 @@ footer {
     .section-title {
         font-size: 28px;
     }
+
+    .certification-card {
+        padding: 22px;
+    }
 }
 
 @media (prefers-reduced-motion: reduce) {
@@ -488,10 +549,12 @@ footer {
 
 <body>
 
+<!-- NAVIGATION -->
+
 <header>
 <nav class="container">
 
-    <a href="#home" class="logo">SREEHARI S</a>
+    <a href="#home" class="logo">SREEHARI.</a>
 
     <button class="menu-btn"
             id="menuBtn"
@@ -505,6 +568,7 @@ footer {
         <li><a href="#about">About</a></li>
         <li><a href="#skills">Skills</a></li>
         <li><a href="#projects">Projects</a></li>
+        <li><a href="#certifications">Certifications</a></li>
         <li><a href="#education">Education</a></li>
         <li><a href="#contact">Contact</a></li>
     </ul>
@@ -541,6 +605,7 @@ footer {
             </p>
 
             <div class="hero-buttons">
+
                 <a href="#projects" class="btn btn-primary">
                     Explore My Work
                 </a>
@@ -548,6 +613,7 @@ footer {
                 <a href="#contact" class="btn btn-outline">
                     Contact Me
                 </a>
+
             </div>
 
         </div>
@@ -555,8 +621,10 @@ footer {
         <div class="photo-area reveal">
 
             <div class="photo-frame">
+
                 <img src="profile.webp"
                      alt="Professional profile photo of Sreehari S">
+
             </div>
 
         </div>
@@ -675,9 +743,7 @@ footer {
                href="https://github.com/sreehari-cse/smart-stroke-detection-ct"
                target="_blank"
                rel="noopener noreferrer">
-
                 View Source Code on GitHub ↗
-
             </a>
 
             <p style="margin-top:15px;font-size:12px;">
@@ -686,6 +752,66 @@ footer {
             </p>
 
         </div>
+
+    </div>
+
+</div>
+
+</section>
+
+<!-- CERTIFICATIONS -->
+
+<section id="certifications">
+
+<div class="container reveal">
+
+    <div class="section-label">My achievements</div>
+
+    <h2 class="section-title">Certifications</h2>
+
+    <div class="certification-card">
+
+        <span class="certificate-badge">
+            NPTEL ELITE CERTIFICATE
+        </span>
+
+        <h3>
+            Fundamentals of Generative AI and Large Language Models:
+            Theory and Practice
+        </h3>
+
+        <p>
+            National Programme on Technology Enhanced Learning (NPTEL)
+        </p>
+
+        <p>
+            Indian Institute of Science, Bangalore
+        </p>
+
+        <div class="certificate-score">67%</div>
+
+        <div class="certificate-details">
+
+            <p>Course duration: 12 Weeks</p>
+
+            <p>Session: July - October 2026</p>
+
+            <p>Online assignments: 21.88 / 25</p>
+
+            <p>Proctored examination: 45 / 75</p>
+
+            <p>Recommended credits: 4</p>
+
+        </div>
+
+        <a class="btn btn-primary"
+           href="nptel-generative-ai-certificate.pdf"
+           target="_blank"
+           rel="noopener noreferrer">
+
+            View NPTEL Certificate ↗
+
+        </a>
 
     </div>
 
@@ -771,6 +897,8 @@ footer {
                 GitHub
             </a>
 
+            <!-- Replace this with your actual LinkedIn profile URL -->
+
             <a class="btn btn-outline"
                href="https://www.linkedin.com/"
                target="_blank"
@@ -788,9 +916,11 @@ footer {
 
 </main>
 
+<!-- FOOTER -->
+
 <footer>
 
-    © 2026 Sreehari S.
+    © 2026 Sreehari S. Built with HTML, CSS and JavaScript.
 
 </footer>
 
@@ -812,13 +942,14 @@ menuBtn.addEventListener("click", () => {
 
 });
 
-// Close mobile menu after clicking a link
+// Close navigation after selecting a menu item
 
 document.querySelectorAll(".nav-links a").forEach(link => {
 
     link.addEventListener("click", () => {
 
         navLinks.classList.remove("active");
+
         menuBtn.setAttribute("aria-expanded", "false");
 
     });
@@ -834,6 +965,7 @@ const observer = new IntersectionObserver(entries => {
         if (entry.isIntersecting) {
 
             entry.target.classList.add("show");
+
             observer.unobserve(entry.target);
 
         }
