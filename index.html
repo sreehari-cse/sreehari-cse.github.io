@@ -4,8 +4,10 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="description" content="Sreehari S - Computer Science student, Python developer and Machine Learning enthusiast.">
-<title>Sreehari S | Developer Portfolio</title>
+
+<meta name="description" content="Sreehari S - Python Developer, Machine Learning and Computer Vision enthusiast.">
+
+<title>Sreehari S | Personal Portfolio</title>
 
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -15,10 +17,10 @@
 :root {
     --bg: #080d1b;
     --surface: #111a2e;
-    --surface2: #16223a;
+    --surface2: #192641;
     --blue: #38bdf8;
     --purple: #a78bfa;
-    --text: #f1f5f9;
+    --white: #f1f5f9;
     --muted: #a3b2c8;
 }
 
@@ -32,11 +34,14 @@
 body {
     font-family: 'Inter', sans-serif;
     background: var(--bg);
-    color: var(--text);
+    color: var(--white);
     line-height: 1.7;
 }
 
-a { text-decoration: none; color: inherit; }
+a {
+    text-decoration: none;
+    color: inherit;
+}
 
 .container {
     width: 88%;
@@ -44,11 +49,13 @@ a { text-decoration: none; color: inherit; }
     margin: auto;
 }
 
+/* NAVIGATION */
+
 header {
     position: sticky;
     top: 0;
     z-index: 100;
-    background: rgba(8,13,27,.92);
+    background: rgba(8,13,27,.95);
     backdrop-filter: blur(14px);
     border-bottom: 1px solid #ffffff12;
 }
@@ -56,19 +63,19 @@ header {
 nav {
     min-height: 75px;
     display: flex;
-    align-items: center;
     justify-content: space-between;
+    align-items: center;
 }
 
 .logo {
-    font-size: 21px;
+    font-size: 22px;
     font-weight: 800;
     color: var(--blue);
 }
 
 .nav-links {
     display: flex;
-    gap: 28px;
+    gap: 25px;
     list-style: none;
 }
 
@@ -78,18 +85,20 @@ nav {
     transition: .3s;
 }
 
-.nav-links a:hover { color: var(--blue); }
+.nav-links a:hover {
+    color: var(--blue);
+}
 
 .menu-btn {
     display: none;
     background: none;
     color: white;
-    border: 0;
+    border: none;
     font-size: 25px;
     cursor: pointer;
 }
 
-/* Hero */
+/* HERO */
 
 .hero {
     min-height: 88vh;
@@ -105,17 +114,18 @@ nav {
     gap: 55px;
 }
 
-.eyebrow {
+.eyebrow,
+.section-label {
     color: var(--blue);
-    font-size: 14px;
-    font-weight: 600;
+    font-size: 13px;
+    font-weight: 700;
     letter-spacing: 2px;
     text-transform: uppercase;
 }
 
 .hero h1 {
     font-size: clamp(38px, 6vw, 65px);
-    line-height: 1.15;
+    line-height: 1.2;
     margin: 18px 0;
 }
 
@@ -127,8 +137,8 @@ nav {
 }
 
 .hero h3 {
-    font-size: 20px;
     color: var(--muted);
+    font-size: 19px;
     font-weight: 500;
     margin-bottom: 15px;
 }
@@ -140,17 +150,17 @@ nav {
 
 .hero-buttons {
     display: flex;
-    gap: 15px;
     flex-wrap: wrap;
-    margin-top: 30px;
+    gap: 15px;
+    margin-top: 28px;
 }
 
 .btn {
     display: inline-block;
     padding: 12px 23px;
     border-radius: 8px;
-    font-weight: 600;
     font-size: 14px;
+    font-weight: 600;
     transition: .3s;
 }
 
@@ -180,15 +190,15 @@ nav {
     border-radius: 50%;
     padding: 7px;
     background: linear-gradient(135deg, var(--blue), var(--purple));
-    animation: float 5s ease-in-out infinite;
     box-shadow: 0 0 60px #38bdf833;
+    animation: float 5s ease-in-out infinite;
 }
 
 .photo-frame img {
     width: 100%;
     height: 100%;
-    border-radius: 50%;
     object-fit: cover;
+    border-radius: 50%;
     border: 5px solid var(--bg);
 }
 
@@ -197,24 +207,16 @@ nav {
     50% { transform: translateY(-13px); }
 }
 
-/* Sections */
+/* GENERAL SECTIONS */
 
 section:not(.hero) {
-    padding: 90px 0;
+    padding: 85px 0;
     scroll-margin-top: 75px;
-}
-
-.section-label {
-    color: var(--blue);
-    font-size: 13px;
-    font-weight: 700;
-    letter-spacing: 2px;
-    text-transform: uppercase;
 }
 
 .section-title {
     font-size: 34px;
-    margin: 8px 0 30px;
+    margin: 8px 0 28px;
 }
 
 .section-text {
@@ -222,7 +224,7 @@ section:not(.hero) {
     color: var(--muted);
 }
 
-/* Skills */
+/* SKILLS */
 
 .skills-grid {
     display: grid;
@@ -231,9 +233,9 @@ section:not(.hero) {
 }
 
 .skill-card {
-    padding: 22px 15px;
     background: var(--surface);
-    border: 1px solid #ffffff10;
+    border: 1px solid #ffffff12;
+    padding: 22px 15px;
     border-radius: 12px;
     text-align: center;
     transition: .3s;
@@ -246,18 +248,18 @@ section:not(.hero) {
 }
 
 .skill-card span {
-    font-size: 15px;
+    font-size: 14px;
     font-weight: 600;
 }
 
-/* Projects */
+/* PROJECT */
 
 .project-card {
     display: grid;
-    grid-template-columns: .85fr 1.15fr;
+    grid-template-columns: .9fr 1.1fr;
     overflow: hidden;
     background: var(--surface);
-    border: 1px solid #ffffff12;
+    border: 1px solid #ffffff15;
     border-radius: 18px;
     transition: .3s;
 }
@@ -268,19 +270,22 @@ section:not(.hero) {
 }
 
 .project-art {
-    min-height: 300px;
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    padding: 25px;
-    background:
-        radial-gradient(circle at 30% 25%, #2563eb88, transparent 40%),
-        linear-gradient(135deg, #172554, #312e81);
+    min-height: 320px;
+    overflow: hidden;
+    background: #050914;
 }
 
-.project-art .brain {
-    font-size: 100px;
-    filter: drop-shadow(0 10px 20px #0008);
+.project-art img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    min-height: 320px;
+    object-fit: cover;
+    transition: transform .5s;
+}
+
+.project-card:hover .project-art img {
+    transform: scale(1.05);
 }
 
 .project-info {
@@ -289,7 +294,8 @@ section:not(.hero) {
 
 .project-info h3 {
     font-size: 23px;
-    margin-bottom: 12px;
+    line-height: 1.4;
+    margin: 12px 0;
 }
 
 .project-info p {
@@ -313,12 +319,14 @@ section:not(.hero) {
 }
 
 .project-link {
+    display: inline-block;
+    margin-top: 8px;
     color: var(--blue);
     font-weight: 600;
     font-size: 14px;
 }
 
-/* Education */
+/* EDUCATION */
 
 .timeline {
     border-left: 2px solid #334b70;
@@ -328,7 +336,7 @@ section:not(.hero) {
 
 .timeline-item {
     position: relative;
-    margin-bottom: 30px;
+    margin-bottom: 25px;
     background: var(--surface);
     padding: 22px;
     border-radius: 10px;
@@ -345,10 +353,16 @@ section:not(.hero) {
     top: 29px;
 }
 
-.timeline-item h3 { font-size: 18px; }
-.timeline-item p { color: var(--muted); font-size: 14px; }
+.timeline-item h3 {
+    font-size: 18px;
+}
 
-/* Contact */
+.timeline-item p {
+    color: var(--muted);
+    font-size: 14px;
+}
+
+/* CONTACT */
 
 .contact-box {
     text-align: center;
@@ -370,7 +384,7 @@ section:not(.hero) {
     flex-wrap: wrap;
 }
 
-/* Animation */
+/* ANIMATIONS */
 
 .reveal {
     opacity: 0;
@@ -383,6 +397,8 @@ section:not(.hero) {
     transform: translateY(0);
 }
 
+/* FOOTER */
+
 footer {
     padding: 25px;
     text-align: center;
@@ -391,8 +407,13 @@ footer {
     font-size: 13px;
 }
 
+/* MOBILE RESPONSIVE */
+
 @media (max-width: 760px) {
-    .menu-btn { display: block; }
+
+    .menu-btn {
+        display: block;
+    }
 
     .nav-links {
         display: none;
@@ -400,38 +421,63 @@ footer {
         top: 75px;
         left: 0;
         width: 100%;
-        background: #10192c;
         padding: 20px;
+        background: #10192c;
         flex-direction: column;
         gap: 15px;
     }
 
-    .nav-links.active { display: flex; }
+    .nav-links.active {
+        display: flex;
+    }
 
     .hero-content {
         grid-template-columns: 1fr;
         text-align: center;
     }
 
-    .hero p { margin: auto; }
+    .hero p {
+        margin: auto;
+    }
 
-    .hero-buttons { justify-content: center; }
+    .hero-buttons {
+        justify-content: center;
+    }
 
-    .photo-area { grid-row: 1; }
+    .photo-area {
+        grid-row: 1;
+    }
 
-    .photo-frame { width: 230px; }
+    .photo-frame {
+        width: 230px;
+    }
 
-    .project-card { grid-template-columns: 1fr; }
+    .project-card {
+        grid-template-columns: 1fr;
+    }
 
-    .project-art { min-height: 190px; }
+    .project-art,
+    .project-art img {
+        min-height: 190px;
+    }
 
-    section:not(.hero) { padding: 65px 0; }
+    .project-art img {
+        max-height: 260px;
+    }
 
-    .section-title { font-size: 28px; }
+    section:not(.hero) {
+        padding: 60px 0;
+    }
+
+    .section-title {
+        font-size: 28px;
+    }
 }
 
 @media (prefers-reduced-motion: reduce) {
-    *, *::before, *::after {
+    *,
+    *::before,
+    *::after {
         animation-duration: .01ms !important;
         transition-duration: .01ms !important;
         scroll-behavior: auto !important;
@@ -444,10 +490,15 @@ footer {
 
 <header>
 <nav class="container">
+
     <a href="#home" class="logo">SREEHARI.</a>
 
-    <button class="menu-btn" id="menuBtn" aria-label="Toggle navigation"
-            aria-expanded="false">☰</button>
+    <button class="menu-btn"
+            id="menuBtn"
+            aria-label="Toggle navigation"
+            aria-expanded="false">
+        ☰
+    </button>
 
     <ul class="nav-links" id="navLinks">
         <li><a href="#home">Home</a></li>
@@ -457,67 +508,103 @@ footer {
         <li><a href="#education">Education</a></li>
         <li><a href="#contact">Contact</a></li>
     </ul>
+
 </nav>
 </header>
 
 <main>
 
+<!-- HOME -->
+
 <section class="hero container" id="home">
+
     <div class="hero-content">
 
         <div class="reveal">
+
             <div class="eyebrow">Welcome to my portfolio</div>
 
-            <h1>Hi, I'm <span class="gradient-text">Sreehari S</span></h1>
+            <h1>
+                Hi, I'm
+                <span class="gradient-text">Sreehari S</span>
+            </h1>
 
-            <h3>Computer Science Student | Python Developer</h3>
+            <h3>
+                Computer Science Student | Python Developer
+            </h3>
 
             <p>
                 I am currently pursuing M.Tech in Computer Science
                 with specialization in Digital Image Computing.
-                I enjoy building practical solutions using Python,
-                Machine Learning, Deep Learning and Computer Vision.
+                I am interested in Python development, Machine Learning,
+                Deep Learning and Computer Vision.
             </p>
 
             <div class="hero-buttons">
-                <a href="#projects" class="btn btn-primary">Explore My Work</a>
-                <a href="#contact" class="btn btn-outline">Contact Me</a>
+                <a href="#projects" class="btn btn-primary">
+                    Explore My Work
+                </a>
+
+                <a href="#contact" class="btn btn-outline">
+                    Contact Me
+                </a>
             </div>
+
         </div>
 
         <div class="photo-area reveal">
+
             <div class="photo-frame">
-                <img src="profile.webp" alt="Sreehari S - Profile Photo">
+                <img src="profile.webp"
+                     alt="Professional profile photo of Sreehari S">
             </div>
+
         </div>
 
     </div>
+
 </section>
 
+<!-- ABOUT -->
+
 <section id="about">
+
 <div class="container reveal">
+
     <div class="section-label">Get to know me</div>
+
     <h2 class="section-title">About Me</h2>
 
     <p class="section-text">
-        I am a Computer Science graduate currently pursuing M.Tech
-        in Digital Image Computing at the University of Kerala.
-        I am interested in software development, artificial intelligence
-        and computer vision. I enjoy learning new technologies and
-        applying my knowledge to real-world problems.
+        I am a Computer Science graduate currently pursuing
+        M.Tech in Digital Image Computing at the University of Kerala.
 
-        My current career goal is to become a Python Developer
-        and continue improving my technical skills.
+        I am interested in software development, Artificial Intelligence,
+        Machine Learning and Computer Vision.
+
+        I enjoy learning new technologies and applying my knowledge
+        to practical problems.
+
+        My career goal is to become a Python Developer and
+        continuously improve my technical skills.
     </p>
+
 </div>
+
 </section>
 
+<!-- SKILLS -->
+
 <section id="skills">
+
 <div class="container reveal">
+
     <div class="section-label">What I work with</div>
+
     <h2 class="section-title">Technical Skills</h2>
 
     <div class="skills-grid">
+
         <div class="skill-card"><span>Python</span></div>
         <div class="skill-card"><span>Flask</span></div>
         <div class="skill-card"><span>Machine Learning</span></div>
@@ -528,29 +615,46 @@ footer {
         <div class="skill-card"><span>Keras</span></div>
         <div class="skill-card"><span>SQL</span></div>
         <div class="skill-card"><span>Image Processing</span></div>
+
     </div>
+
 </div>
+
 </section>
 
+<!-- PROJECTS -->
+
 <section id="projects">
+
 <div class="container reveal">
+
     <div class="section-label">Things I have built</div>
+
     <h2 class="section-title">Featured Project</h2>
 
     <div class="project-card">
 
         <div class="project-art">
-            <div class="brain">🧠</div>
+
+            <img src="brain.webp"
+                 alt="Artificial intelligence brain visualization">
+
         </div>
 
         <div class="project-info">
-            <div class="section-label">Deep Learning · Computer Vision</div>
 
-            <h3>Smart Stroke Detection Using Brain CT Images</h3>
+            <div class="section-label">
+                Deep Learning | Computer Vision
+            </div>
+
+            <h3>
+                Smart Stroke Detection Using Brain CT Images
+            </h3>
 
             <p>
                 An academic deep learning project that classifies
                 brain CT images into two categories: Normal and Stroke.
+
                 The model uses MobileNetV2 with ImageNet pre-trained
                 weights and transfer learning.
 
@@ -569,49 +673,84 @@ footer {
 
             <a class="project-link"
                href="https://github.com/sreehari-cse/smart-stroke-detection-ct"
-               target="_blank" rel="noopener noreferrer">
+               target="_blank"
+               rel="noopener noreferrer">
+
                 View Source Code on GitHub ↗
+
             </a>
 
             <p style="margin-top:15px;font-size:12px;">
                 Academic prototype only. Not clinically validated
                 and not intended for medical diagnosis.
             </p>
+
         </div>
 
     </div>
+
 </div>
+
 </section>
 
+<!-- EDUCATION -->
+
 <section id="education">
+
 <div class="container reveal">
+
     <div class="section-label">My academic journey</div>
+
     <h2 class="section-title">Education</h2>
 
     <div class="timeline">
 
         <div class="timeline-item">
+
             <h3>M.Tech - Digital Image Computing</h3>
-            <p>Department of Computer Science, University of Kerala</p>
+
+            <p>
+                Department of Computer Science,
+                University of Kerala
+            </p>
+
             <p>September 2026 - Expected March 2028</p>
+
             <p>Currently pursuing</p>
+
         </div>
 
         <div class="timeline-item">
+
             <h3>B.Tech - Computer Science and Engineering</h3>
-            <p>University College of Engineering, Kariavattom</p>
+
+            <p>
+                University College of Engineering, Kariavattom
+            </p>
+
             <p>2022 - 2026</p>
+
         </div>
 
     </div>
+
 </div>
+
 </section>
 
+<!-- CONTACT -->
+
 <section id="contact">
+
 <div class="container reveal">
+
     <div class="contact-box">
+
         <div class="section-label">Let's connect</div>
-        <h2 class="section-title">Have a project or opportunity?</h2>
+
+        <h2 class="section-title">
+            Have a project or opportunity?
+        </h2>
 
         <p>
             I am always interested in learning, collaborating
@@ -619,6 +758,7 @@ footer {
         </p>
 
         <div class="contact-links">
+
             <a class="btn btn-primary"
                href="mailto:sreeharisureshbabu2@gmail.com">
                 Email Me
@@ -626,58 +766,90 @@ footer {
 
             <a class="btn btn-outline"
                href="https://github.com/sreehari-cse"
-               target="_blank" rel="noopener noreferrer">
+               target="_blank"
+               rel="noopener noreferrer">
                 GitHub
             </a>
 
             <a class="btn btn-outline"
                href="https://www.linkedin.com/"
-               target="_blank" rel="noopener noreferrer">
+               target="_blank"
+               rel="noopener noreferrer">
                 LinkedIn
             </a>
+
         </div>
+
     </div>
+
 </div>
+
 </section>
 
 </main>
 
 <footer>
+
     © 2026 Sreehari S. Built with HTML, CSS and JavaScript.
+
 </footer>
 
 <script>
+
+// Mobile navigation
+
 const menuBtn = document.getElementById("menuBtn");
 const navLinks = document.getElementById("navLinks");
 
 menuBtn.addEventListener("click", () => {
+
     navLinks.classList.toggle("active");
+
     menuBtn.setAttribute(
         "aria-expanded",
         navLinks.classList.contains("active")
     );
+
 });
+
+// Close mobile menu after clicking a link
 
 document.querySelectorAll(".nav-links a").forEach(link => {
+
     link.addEventListener("click", () => {
+
         navLinks.classList.remove("active");
         menuBtn.setAttribute("aria-expanded", "false");
+
     });
+
 });
 
-// Reveal sections when they enter the screen.
+// Scroll reveal animation
+
 const observer = new IntersectionObserver(entries => {
+
     entries.forEach(entry => {
+
         if (entry.isIntersecting) {
+
             entry.target.classList.add("show");
             observer.unobserve(entry.target);
+
         }
+
     });
-}, { threshold: 0.12 });
+
+}, {
+    threshold: 0.12
+});
 
 document.querySelectorAll(".reveal").forEach(element => {
+
     observer.observe(element);
+
 });
+
 </script>
 
 </body>
